@@ -23,7 +23,9 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
     { label: 'About', href: '#about' },
     { label: 'Services', href: '#services' },
     { label: 'Portfolio', href: '#portfolio' },
+    { label: 'Who I Help', href: '#niches' },
     { label: 'My Process', href: '#process' },
+    { label: 'Pricing', href: '#pricing' },
     { label: 'Contact', href: '#contact' }
   ];
 
