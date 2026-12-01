@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUpRight, ArrowRight, Sparkles } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import { REELS } from '../data/extraData';
 import {
   StarDoodle,
   ScratchDoodle,
@@ -74,10 +75,10 @@ export const Hero: React.FC = () => {
             {/* Action Buttons */}
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
-                href="#portfolio"
+                href={REELS.length ? '#showreel' : '#portfolio'}
                 className="inline-flex items-center gap-2 bg-[#111111] text-white hover:bg-[#FF6418] px-7 py-3.5 rounded-full font-bold text-sm uppercase tracking-wider sticker-btn border-2 border-[#111111] transition-all"
               >
-                <span>Explore My Work</span>
+                <span>{REELS.length ? 'Watch My Work' : 'Explore My Work'}</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
 

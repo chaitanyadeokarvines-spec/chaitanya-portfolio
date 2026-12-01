@@ -15,6 +15,7 @@ import { StatsStrip } from './components/StatsStrip';
 import { Niches } from './components/Niches';
 import { Pricing } from './components/Pricing';
 import { Faq } from './components/Faq';
+import { Showreel } from './components/Showreel';
 import { WhatsAppButton } from './components/WhatsAppButton';
 
 export default function App() {
@@ -22,7 +23,7 @@ export default function App() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'services', 'portfolio', 'niches', 'process', 'pricing', 'contact'];
+      const sections = ['home', 'showreel', 'about', 'services', 'portfolio', 'niches', 'process', 'pricing', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const sectionId of sections) {
@@ -52,6 +53,7 @@ export default function App() {
         <Hero />
         <Marquee />
         <StatsStrip />
+        <Showreel />
         <Reveal y={20}><About /></Reveal>
         <Reveal y={20}><Services /></Reveal>
         <Reveal y={20}><Portfolio /></Reveal>

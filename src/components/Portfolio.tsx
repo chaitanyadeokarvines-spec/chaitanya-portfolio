@@ -61,8 +61,14 @@ export const Portfolio: React.FC = () => {
                       background: `linear-gradient(135deg, ${project.accentColor} 0%, #111111 120%)`
                     }}
                   >
+                    {project.thumbnail && (
+                      <>
+                        <img src={project.thumbnail} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/30" />
+                      </>
+                    )}
                     {/* Top Row inside thumbnail */}
-                    <div className="flex items-center justify-between">
+                    <div className="relative flex items-center justify-between">
                       <div className="bg-white/95 text-[#111111] px-3 py-1 rounded-full text-xs font-mono font-bold flex items-center gap-1.5 border border-black shadow-xs">
                         {isYouTube ? (
                           <Youtube className="w-3.5 h-3.5 text-red-600" />
@@ -78,7 +84,7 @@ export const Portfolio: React.FC = () => {
                     </div>
 
                     {/* Middle Graphic Label */}
-                    <div className="text-center my-auto">
+                    <div className="relative text-center my-auto">
                       <h4 className="text-3xl sm:text-4xl font-display font-black text-white tracking-tight drop-shadow-[2px_2px_0px_#111111]">
                         {project.title}
                       </h4>
@@ -88,7 +94,7 @@ export const Portfolio: React.FC = () => {
                     </div>
 
                     {/* Bottom Row inside thumbnail */}
-                    <div className="flex items-center justify-between text-white/90 text-xs font-mono">
+                    <div className="relative flex items-center justify-between text-white/90 text-xs font-mono">
                       <span>VERIFIED CASE STUDY</span>
                       <span className="flex items-center gap-1 font-bold group-hover:translate-x-1 transition-transform">
                         <span>Inspect</span>

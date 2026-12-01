@@ -127,3 +127,34 @@ export const STATS = [
   { value: '9:16 + 16:9', label: 'Reels & YouTube' },
   { value: '24-48h', label: 'Short-form turnaround' }
 ];
+
+/* ------------------------------------------------------------------ */
+/* SHOWREEL: add your real videos here. The section appears on the     */
+/* site automatically once this list has at least one item.            */
+/*                                                                     */
+/*  - YouTube video:  { type: 'youtube', src: 'VIDEO_ID' }             */
+/*      (VIDEO_ID is the part after watch?v= in the link)              */
+/*  - Your own file:  { type: 'file', src: '/work/my-reel.mp4' }       */
+/*      (put the file in the public/work folder, optional poster)      */
+/*  - Instagram reel: { type: 'instagram', src: 'https://...' }        */
+/*      (opens Instagram in a new tab)                                 */
+/*                                                                     */
+/*  orientation: 'vertical' for reels/shorts, 'horizontal' for YouTube */
+/*  category: any label, used for the filter buttons                   */
+/* ------------------------------------------------------------------ */
+export interface ReelItem {
+  id: string;
+  title: string;
+  category: string;
+  client?: string;
+  type: 'youtube' | 'file' | 'instagram';
+  src: string;
+  poster?: string;
+  orientation: 'vertical' | 'horizontal';
+}
+
+export const REELS: ReelItem[] = [
+  // Example (delete the // to use):
+  // { id: 'r1', title: 'Property Walkthrough', category: 'Real Estate', client: 'Client name',
+  //   type: 'file', src: '/work/walkthrough.mp4', poster: '/work/walkthrough.jpg', orientation: 'vertical' },
+];
