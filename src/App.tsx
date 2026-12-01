@@ -23,7 +23,7 @@ export default function App() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'showreel', 'about', 'services', 'portfolio', 'niches', 'process', 'pricing', 'contact'];
+      const sections = ['home', 'portfolio', 'showreel', 'about', 'services', 'niches', 'process', 'pricing', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const sectionId of sections) {
@@ -52,11 +52,11 @@ export default function App() {
       <main className="flex-grow">
         <Hero />
         <Marquee />
+        <Reveal y={20}><Portfolio /></Reveal>
         <StatsStrip />
         <Showreel />
         <Reveal y={20}><About /></Reveal>
         <Reveal y={20}><Services /></Reveal>
-        <Reveal y={20}><Portfolio /></Reveal>
         <Reveal y={20}><Niches /></Reveal>
         <Reveal y={20}><Process /></Reveal>
         <Reveal y={20}><Pricing /></Reveal>
