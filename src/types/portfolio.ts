@@ -6,6 +6,8 @@ export interface ProjectCaseStudy {
   accentColor: string;
   externalUrl: string;
   thumbnail?: string;
+  videoId?: string;
+  videoOrientation?: 'vertical' | 'horizontal';
   shortDescription: string;
   tags: string[];
   caseStudy: {

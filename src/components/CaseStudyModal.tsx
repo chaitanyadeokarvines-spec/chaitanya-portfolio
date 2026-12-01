@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, ExternalLink, Sparkles, CheckCircle, Edit3, Save, Video, Tag, Calendar, UserCheck } from 'lucide-react';
 import { ProjectCaseStudy } from '../types/portfolio';
+import { PROJECTS } from '../data/portfolioData';
 import { StarDoodle, SmileyDoodle } from './Doodles';
 
 interface CaseStudyModalProps {
@@ -45,7 +46,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               style={{ backgroundColor: project.accentColor }}
             />
             <span className="font-mono text-xs uppercase tracking-wider font-bold">
-              CASE STUDY 0{project.id === 'hgpworld' ? '1' : project.id === 'worldatlas' ? '2' : project.id === 'aye-mumbhai' ? '3' : '4'}
+              CASE STUDY 0{PROJECTS.findIndex((p) => p.id === project.id) + 1}
             </span>
             <span className="text-gray-400">/</span>
             <span className="text-xs font-mono text-gray-300 hidden sm:inline">{project.client}</span>
@@ -107,6 +108,25 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               </div>
             </div>
           </div>
+
+          {/* Playable video */}
+          {project.videoId && (
+            <div className="flex justify-center">
+              <div
+                className={`w-full overflow-hidden rounded-2xl border-3 border-[#111111] bg-black shadow-[6px_6px_0px_#111111] ${
+                  project.videoOrientation === 'vertical' ? 'max-w-[320px] aspect-[9/16]' : 'max-w-3xl aspect-video'
+                }`}
+              >
+                <iframe
+                  className="w-full h-full"
+                  src={`https://www.youtube-nocookie.com/embed/${project.videoId}?rel=0`}
+                  title={`${project.title} video`}
+                  allow="encrypted-media; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </div>
+          )}
 
           {/* Section 01: Project Overview */}
           <div className="bg-white p-6 sm:p-8 rounded-2xl border-2 border-[#111111] shadow-[4px_4px_0px_#111111]">
