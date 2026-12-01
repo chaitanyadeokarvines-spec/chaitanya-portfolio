@@ -21,10 +21,10 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
   const navItems = [
     { label: 'Home', href: '#home' },
+    { label: 'Portfolio', href: '#portfolio' },
     ...(REELS.length ? [{ label: 'Showreel', href: '#showreel' }] : []),
     { label: 'About', href: '#about' },
     { label: 'Services', href: '#services' },
-    { label: 'Portfolio', href: '#portfolio' },
     { label: 'Who I Help', href: '#niches' },
     { label: 'My Process', href: '#process' },
     { label: 'Pricing', href: '#pricing' },
