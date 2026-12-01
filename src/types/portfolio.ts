@@ -5,6 +5,7 @@ export interface ProjectCaseStudy {
   category: string;
   accentColor: string;
   externalUrl: string;
+  thumbnail?: string;
   shortDescription: string;
   tags: string[];
   caseStudy: {

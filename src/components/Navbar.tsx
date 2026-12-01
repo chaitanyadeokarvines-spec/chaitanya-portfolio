@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import { REELS } from '../data/extraData';
 
 interface NavbarProps {
   activeSection: string;
@@ -20,10 +21,13 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
   const navItems = [
     { label: 'Home', href: '#home' },
+    ...(REELS.length ? [{ label: 'Showreel', href: '#showreel' }] : []),
     { label: 'About', href: '#about' },
     { label: 'Services', href: '#services' },
     { label: 'Portfolio', href: '#portfolio' },
+    { label: 'Who I Help', href: '#niches' },
     { label: 'My Process', href: '#process' },
+    { label: 'Pricing', href: '#pricing' },
     { label: 'Contact', href: '#contact' }
   ];
 

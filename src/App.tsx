@@ -11,13 +11,19 @@ import { Reveal } from './components/Reveal';
 import { Marquee } from './components/Marquee';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
+import { StatsStrip } from './components/StatsStrip';
+import { Niches } from './components/Niches';
+import { Pricing } from './components/Pricing';
+import { Faq } from './components/Faq';
+import { Showreel } from './components/Showreel';
+import { WhatsAppButton } from './components/WhatsAppButton';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'services', 'portfolio', 'process', 'contact'];
+      const sections = ['home', 'showreel', 'about', 'services', 'portfolio', 'niches', 'process', 'pricing', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const sectionId of sections) {
@@ -46,17 +52,23 @@ export default function App() {
       <main className="flex-grow">
         <Hero />
         <Marquee />
+        <StatsStrip />
+        <Showreel />
         <Reveal y={20}><About /></Reveal>
         <Reveal y={20}><Services /></Reveal>
         <Reveal y={20}><Portfolio /></Reveal>
+        <Reveal y={20}><Niches /></Reveal>
         <Reveal y={20}><Process /></Reveal>
+        <Reveal y={20}><Pricing /></Reveal>
         <Reveal y={20}><Skills /></Reveal>
         <ShowcaseBanner />
+        <Reveal y={20}><Faq /></Reveal>
         <Contact />
       </main>
 
       {/* Footer */}
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }
