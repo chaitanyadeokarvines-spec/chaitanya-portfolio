@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowUpRight, ArrowRight, Sparkles } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { REELS } from '../data/extraData';
+import { HeroPortrait } from './HeroPortrait';
 import {
   StarDoodle,
   ScratchDoodle,
@@ -109,88 +110,9 @@ export const Hero: React.FC = () => {
 
           </div>
 
-          {/* RIGHT SIDE: Large Portrait Cutout Composition */}
+          {/* RIGHT SIDE: Portrait with floating folders */}
           <div className="lg:col-span-5 relative flex justify-center">
-            
-            {/* Blue fluid abstract backdrop blob inspired by reference image */}
-            <div className="absolute -inset-4 sm:-inset-6 z-0 pointer-events-none">
-              <svg
-                viewBox="0 0 450 450"
-                className="w-full h-full text-[#3467FF] opacity-90 drop-shadow-[5px_6px_0px_#111111]"
-                fill="currentColor"
-              >
-                <path d="M380,180 C410,250 390,360 310,400 C230,440 120,410 70,340 C20,270 30,160 90,90 C150,20 280,30 340,90 C370,120 370,150 380,180 Z" />
-              </svg>
-            </div>
-
-            {/* Yellow Starburst Sticker (Top Right) */}
-            <div className="absolute -top-6 -right-4 sm:-right-8 z-30 transform rotate-12">
-              <StarburstBadge
-                textTop="GOOD IDEAS."
-                textBottom="BETTER CONTENT."
-                className="scale-90 sm:scale-100"
-              />
-            </div>
-
-            {/* Main Editorial Card Container */}
-            <div className="relative z-10 w-full max-w-md bg-[#F5F3EE] rounded-3xl border-3 border-[#111111] p-5 shadow-[8px_10px_0px_#111111] overflow-hidden">
-              
-              {/* Inner Cutout Canvas */}
-              <div className="relative aspect-[4/5] w-full rounded-2xl bg-gradient-to-b from-[#EAE8E3] to-[#DDD9CE] border-2 border-[#111111] overflow-hidden flex flex-col justify-between">
-                
-                {/* Background graphic elements inside photo card */}
-                <div className="absolute top-4 left-4 z-20 flex items-center gap-1.5 bg-[#111111] text-white px-2.5 py-1 rounded-md text-[10px] font-mono uppercase tracking-wider shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FF6418]" />
-                  <span>CHAITANYA DEOKAR</span>
-                </div>
-
-                {/* Hand-drawn scribble tag on card */}
-                <div className="absolute top-14 right-4 z-20 font-marker text-xs text-[#111111] transform rotate-6 bg-[#FFD329] px-2 py-0.5 rounded border border-black shadow-[2px_2px_0px_#111111]">
-                  CREATE.
-                </div>
-
-                {/* Fixed Portrait Content: Full-Bleed High Quality Photo */}
-                <div className="absolute inset-0 w-full h-full">
-                  <img
-                    src={userPhoto}
-                    alt="Chaitanya Deokar"
-                    className="w-full h-full object-cover filter contrast-105"
-                    referrerPolicy="no-referrer"
-                  />
-                  {/* Subtle soft gradient vignette overlay at the bottom for readability */}
-                  <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/50 via-black/10 to-transparent pointer-events-none" />
-                </div>
-
-                {/* Bottom Sticker Elements: INSPIRE & GROW */}
-                <div className="relative z-20 w-full flex items-center justify-between p-4 mt-auto">
-                  <div className="font-marker text-xs text-white bg-[#3467FF] px-2.5 py-1 rounded border border-black shadow-[2px_2px_0px_#111111] transform -rotate-3">
-                    INSPIRE.
-                  </div>
-                  <div className="font-marker text-xs text-[#111111] bg-[#FFD329] px-2.5 py-1 rounded border border-black shadow-[2px_2px_0px_#111111] transform rotate-3">
-                    GROW.
-                  </div>
-                </div>
-
-              </div>
-
-              {/* Bottom Card Footer Strip */}
-              <div className="mt-3 flex items-center justify-between text-xs font-mono font-bold text-[#111111]">
-                <div className="flex items-center gap-1">
-                  <span>AI CREATIVE</span>
-                  <span className="text-[#FF6418]">★</span>
-                  <span>STRATEGY</span>
-                </div>
-                <div className="text-[10px] text-gray-500 font-mono">
-                  CH-2026
-                </div>
-              </div>
-            </div>
-
-            {/* Floating Doodled Arrow pointing to hero text */}
-            <div className="absolute -bottom-6 -left-8 z-30 hidden sm:block">
-              <ArrowDoodle color="#FF6418" direction="curved" />
-            </div>
-
+            <HeroPortrait />
           </div>
 
         </div>
