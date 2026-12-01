@@ -37,6 +37,8 @@ export const PROJECTS: ProjectCaseStudy[] = [
     category: 'YouTube Content & Branding',
     accentColor: '#FF6418',
     externalUrl: 'https://www.youtube.com/@HGPworld',
+    videoId: 'GDYXwF1Ha1k',
+    videoOrientation: 'vertical',
     shortDescription:
       'Creative content and digital branding work supporting the online presence of HGPworld.',
     tags: ['YouTube Production', 'Visual Branding', 'Thumbnail Design', 'Audience Retention'],
@@ -59,40 +61,14 @@ export const PROJECTS: ProjectCaseStudy[] = [
     }
   },
   {
-    id: 'worldatlas',
-    title: 'WorldAtlas',
-    client: 'WorldAtlas',
-    category: 'YouTube Content & Branding',
-    accentColor: '#3467FF',
-    externalUrl: 'https://www.youtube.com/@worldatlas',
-    shortDescription:
-      'Content-focused creative work supporting WorldAtlas and its digital presence.',
-    tags: ['Educational Media', 'Visual Storytelling', 'Documentary Editing', 'Digital Branding'],
-    caseStudy: {
-      overview:
-        'Content-focused creative support for WorldAtlas, bringing educational, geographical, and cultural narratives to life for a global YouTube audience through crisp editing and thoughtful visual branding.',
-      objectives: [
-        'Translate intricate geographic and educational research into captivating visual stories',
-        'Maintain impeccable brand consistency across all digital content assets',
-        'Improve viewer engagement through dynamic map visualizations and animated graphic overlays',
-        'Strengthen YouTube content delivery with structured visual chapters'
-      ],
-      role: 'Content Strategist & Video Editor',
-      creativeApproach:
-        'Employed clean motion design, carefully timed soundtrack integration, and visual pacing designed to educate while captivating general interest audiences across age demographics.',
-      workShowcaseDescription:
-        'Motion graphic map overlays, documentary-style transitions, informative lower thirds, and video chapter title sequences.',
-      outcomeAndLearnings:
-        'Reinforced WorldAtlas as a go-to educational digital platform while deepening engagement and viewer retention on complex documentary topics.'
-    }
-  },
-  {
     id: 'aye-mumbhai',
     title: 'Aye Mumbhai',
     client: 'Aye Mumbhai',
     category: 'Channel Growth & Revitalization',
     accentColor: '#FFD329',
     externalUrl: 'https://www.youtube.com/@AyeMumbhai',
+    videoId: 'VOfnwnJsR3E',
+    videoOrientation: 'horizontal',
     shortDescription:
       "Contributed to improving content strategy and supporting efforts to rebuild the channel's online presence.",
     tags: ['Channel Revitalization', 'Content Strategy', 'Urban Culture', 'Pacing Optimization'],

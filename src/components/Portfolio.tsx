@@ -43,9 +43,10 @@ export const Portfolio: React.FC = () => {
         </div>
 
         {/* Desktop: Two-column grid, Mobile: Single-column */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-8">
           {PROJECTS.map((project, index) => {
             const isYouTube = project.externalUrl.includes('youtube.com');
+            const thumb = project.thumbnail || (project.videoId ? `https://img.youtube.com/vi/${project.videoId}/hqdefault.jpg` : undefined);
 
             return (
               <div
@@ -61,9 +62,9 @@ export const Portfolio: React.FC = () => {
                       background: `linear-gradient(135deg, ${project.accentColor} 0%, #111111 120%)`
                     }}
                   >
-                    {project.thumbnail && (
+                    {thumb && (
                       <>
-                        <img src={project.thumbnail} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
+                        <img src={thumb} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/30" />
                       </>
                     )}
@@ -95,7 +96,7 @@ export const Portfolio: React.FC = () => {
 
                     {/* Bottom Row inside thumbnail */}
                     <div className="relative flex items-center justify-between text-white/90 text-xs font-mono">
-                      <span>VERIFIED CASE STUDY</span>
+                      <span>{project.videoId ? '▶ PLAY VIDEO' : 'VERIFIED CASE STUDY'}</span>
                       <span className="flex items-center gap-1 font-bold group-hover:translate-x-1 transition-transform">
                         <span>Inspect</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -138,7 +139,7 @@ export const Portfolio: React.FC = () => {
                     className="inline-flex items-center gap-2 bg-[#111111] text-white group-hover:bg-[#FF6418] px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider sticker-btn transition-colors border border-black"
                   >
                     <Eye className="w-3.5 h-3.5" />
-                    <span>View Case Study</span>
+                    <span>{project.videoId ? 'Watch Video' : 'View Case Study'}</span>
                   </button>
 
                   {/* Direct External Link */}
