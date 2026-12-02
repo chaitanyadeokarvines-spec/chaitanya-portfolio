@@ -5,6 +5,8 @@ export interface ProjectCaseStudy {
   category: string;
   accentColor: string;
   externalUrl: string;
+  /** Shown on the card and pop-up, e.g. @HGPworld */
+  handle: string;
   thumbnail?: string;
   /** YouTube video id (plays in a pop-up) */
   videoId?: string;
