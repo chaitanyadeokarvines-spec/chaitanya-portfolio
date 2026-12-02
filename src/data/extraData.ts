@@ -68,7 +68,7 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'starter',
     name: 'STARTER',
-    price: '$120',
+    price: '$150',
     period: '/ month',
     tagline: 'Editing only. You shoot, I polish.',
     features: ['8 short-form edits / month', 'Captions & sound design', 'Basic cover images', '2 revision rounds'],
@@ -78,7 +78,7 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'growth',
     name: 'GROWTH',
-    price: '$250',
+    price: '$320',
     period: '/ month',
     tagline: 'Edits plus posting. The one most clients pick.',
     features: ['12 reels or shorts / month', 'Captions, hashtags & posting', 'Custom covers / thumbnails', 'Monthly content calendar', 'Priority turnaround'],
@@ -89,7 +89,7 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'full',
     name: 'FULL SERVICE',
-    price: '$400+',
+    price: '$550+',
     period: '/ month',
     tagline: 'Strategy, editing and growth in one place.',
     features: ['16+ videos / month', 'Content strategy & trend research', 'Posting & community engagement', 'Monthly performance report', 'Optional Meta Ads creatives'],
