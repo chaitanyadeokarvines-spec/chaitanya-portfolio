@@ -68,7 +68,7 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'starter',
     name: 'STARTER',
-    price: '₹8,000',
+    price: '$120',
     period: '/ month',
     tagline: 'Editing only. You shoot, I polish.',
     features: ['8 short-form edits / month', 'Captions & sound design', 'Basic cover images', '2 revision rounds'],
@@ -78,7 +78,7 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'growth',
     name: 'GROWTH',
-    price: '₹18,000',
+    price: '$250',
     period: '/ month',
     tagline: 'Edits plus posting. The one most clients pick.',
     features: ['12 reels or shorts / month', 'Captions, hashtags & posting', 'Custom covers / thumbnails', 'Monthly content calendar', 'Priority turnaround'],
@@ -89,7 +89,7 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'full',
     name: 'FULL SERVICE',
-    price: '₹30,000+',
+    price: '$400+',
     period: '/ month',
     tagline: 'Strategy, editing and growth in one place.',
     features: ['16+ videos / month', 'Content strategy & trend research', 'Posting & community engagement', 'Monthly performance report', 'Optional Meta Ads creatives'],
@@ -113,7 +113,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: 'Do you work with clients outside India?',
-    a: 'Yes. I work remotely with clients worldwide and can invoice in other currencies.'
+    a: 'Yes. I work remotely with clients worldwide. Prices are in US dollars, and I can invoice in other currencies on request.'
   },
   {
     q: 'What if I want changes?',
