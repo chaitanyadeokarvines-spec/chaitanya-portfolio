@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, ExternalLink, Youtube, Instagram, Sparkles, Eye } from 'lucide-react';
+import { ArrowUpRight, ExternalLink, Youtube, Instagram, Sparkles, Eye, Play } from 'lucide-react';
 import { PROJECTS } from '../data/portfolioData';
 import { ProjectCaseStudy } from '../types/portfolio';
 import { CaseStudyModal } from './CaseStudyModal';
@@ -36,7 +36,7 @@ export const Portfolio: React.FC = () => {
 
           <div className="flex items-center gap-3">
             <span className="font-hand text-xl font-bold text-[#FF6418] transform -rotate-1">
-              Click any project to inspect full case study
+              Tap a project to watch the work
             </span>
             <SmileyDoodle size={30} color="#FF6418" />
           </div>
@@ -46,6 +46,7 @@ export const Portfolio: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-8">
           {PROJECTS.map((project, index) => {
             const isYouTube = project.externalUrl.includes('youtube.com');
+            const hasVideo = Boolean(project.videoId || project.videoFile);
             const thumb = project.thumbnail || (project.videoId ? `https://img.youtube.com/vi/${project.videoId}/hqdefault.jpg` : undefined);
 
             return (
@@ -84,19 +85,24 @@ export const Portfolio: React.FC = () => {
                       </div>
                     </div>
 
-                    {/* Middle Graphic Label */}
-                    <div className="relative text-center my-auto">
-                      <h4 className="text-3xl sm:text-4xl font-display font-black text-white tracking-tight drop-shadow-[2px_2px_0px_#111111]">
-                        {project.title}
-                      </h4>
-                      <p className="text-xs font-mono font-semibold text-white/90 mt-1 uppercase tracking-wider">
-                        {project.category}
-                      </p>
-                    </div>
+                    {/* Middle: play button over an image, or the title on a plain colour block */}
+                    {thumb ? (
+                      <div className="relative my-auto flex justify-center">
+                        <span className="w-14 h-14 rounded-full bg-[#FFD329] text-[#111111] border-2 border-[#111111] flex items-center justify-center shadow-[3px_4px_0px_#111111] group-hover:scale-110 transition-transform">
+                          <Play className="w-6 h-6 fill-[#111111]" />
+                        </span>
+                      </div>
+                    ) : (
+                      <div className="relative text-center my-auto">
+                        <h4 className="text-3xl sm:text-4xl font-display font-black text-white tracking-tight drop-shadow-[2px_2px_0px_#111111]">
+                          {project.title}
+                        </h4>
+                      </div>
+                    )}
 
                     {/* Bottom Row inside thumbnail */}
                     <div className="relative flex items-center justify-between text-white/90 text-xs font-mono">
-                      <span>{project.videoId ? '▶ PLAY VIDEO' : 'VERIFIED CASE STUDY'}</span>
+                      <span>{hasVideo ? '▶ PLAY VIDEO' : 'CASE STUDY'}</span>
                       <span className="flex items-center gap-1 font-bold group-hover:translate-x-1 transition-transform">
                         <span>Inspect</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -111,9 +117,7 @@ export const Portfolio: React.FC = () => {
 
                   {/* Metadata Row: Category & Creator (Zero-Pill clean text formatting) */}
                   <div className="flex items-center gap-2 text-xs font-mono text-gray-600 uppercase tracking-wider mb-2">
-                    <span className="font-bold text-[#FF6418]">{project.client}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{project.category}</span>
+                    <span className="font-bold text-[#FF6418]">{project.category}</span>
                   </div>
 
                   {/* Project Title */}
@@ -139,7 +143,7 @@ export const Portfolio: React.FC = () => {
                     className="inline-flex items-center gap-2 bg-[#111111] text-white group-hover:bg-[#FF6418] px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider sticker-btn transition-colors border border-black"
                   >
                     <Eye className="w-3.5 h-3.5" />
-                    <span>{project.videoId ? 'Watch Video' : 'View Case Study'}</span>
+                    <span>{hasVideo ? 'Watch Video' : 'View Case Study'}</span>
                   </button>
 
                   {/* Direct External Link */}
