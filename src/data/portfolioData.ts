@@ -39,84 +39,52 @@ export const PROJECTS: ProjectCaseStudy[] = [
     externalUrl: 'https://www.youtube.com/@HGPworld',
     videoId: 'GDYXwF1Ha1k',
     videoOrientation: 'vertical',
-    shortDescription:
-      'Creative content and digital branding work supporting the online presence of HGPworld.',
-    tags: ['YouTube Production', 'Visual Branding', 'Thumbnail Design', 'Audience Retention'],
-    caseStudy: {
-      overview:
-        'Collaborative creative content and digital branding effort dedicated to elevating the digital presentation and YouTube presence of HGPworld through engaging video narratives and sharp visual design.',
-      objectives: [
-        'Establish an instantly identifiable visual identity across YouTube uploads',
-        'Optimize video editing pace to improve average view duration and viewer retention',
-        'Design high-contrast, click-worthy custom thumbnails and brand packaging',
-        'Align digital content with broader audience growth initiatives'
-      ],
-      role: 'Creative Strategist & Video Editor',
-      creativeApproach:
-        'Focused on narrative hooks in the opening 30 seconds, dynamic pacing, curated motion graphics, and bold typographic framing that aligns with modern digital consumption habits.',
-      workShowcaseDescription:
-        'Video packaging, episodic title animations, high-retention editing timeline layouts, and YouTube channel brand kit.',
-      outcomeAndLearnings:
-        'Successfully delivered consistent, high-standard content assets reinforcing brand equity, streamlined post-production workflows, and established repeatable creative guidelines for future releases.'
-    }
+    shortDescription: 'Video editing and visual branding for the HGPworld YouTube channel.',
+    role: 'Creative Strategist & Video Editor',
+    whatIDid: [
+      'Edited videos with strong hooks and tight pacing',
+      'Designed thumbnails and a consistent channel look',
+      'Planned content to keep viewers watching'
+    ],
+    tags: ['Video Editing', 'Thumbnails', 'Branding']
   },
   {
     id: 'aye-mumbhai',
     title: 'Aye Mumbhai',
     client: 'Aye Mumbhai',
-    category: 'Channel Growth & Revitalization',
+    category: 'Channel Growth & Revamp',
     accentColor: '#FFD329',
     externalUrl: 'https://www.youtube.com/@AyeMumbhai',
     videoId: 'VOfnwnJsR3E',
     videoOrientation: 'horizontal',
-    shortDescription:
-      "Contributed to improving content strategy and supporting efforts to rebuild the channel's online presence.",
-    tags: ['Channel Revitalization', 'Content Strategy', 'Urban Culture', 'Pacing Optimization'],
-    caseStudy: {
-      overview:
-        "Contributed to improving overall content strategy and supporting strategic efforts to rebuild and modernize Aye Mumbhai's online presence and YouTube channel reach.",
-      objectives: [
-        'Analyze legacy content performance to pinpoint opportunities for editorial renewal',
-        'Formulate a refreshed content format celebrating urban culture, streets, and human stories',
-        'Upgrade editing rhythm with fast-paced contemporary cuts and upbeat sound design',
-        'Re-engage existing subscribers while expanding algorithmic reach to new viewers'
-      ],
-      role: 'Creative Strategist & Channel Consultant',
-      creativeApproach:
-        'Conducted an in-depth audit of viewer drop-off points, developed a revitalized thumbnail and title taxonomy, and introduced punchy multi-camera edits designed to captivate urban storytelling enthusiasts.',
-      workShowcaseDescription:
-        'Revitalized episodic thumbnails, dynamic intro cuts, sound effect staging, and restructured content calendars.',
-      outcomeAndLearnings:
-        'Re-ignited channel momentum with improved audience interaction and laid down a structured content roadmap for sustained audience growth.'
-    }
+    shortDescription: "Content strategy and editing to rebuild the channel's online presence.",
+    role: 'Creative Strategist & Channel Consultant',
+    whatIDid: [
+      'Reviewed past videos and refreshed the content plan',
+      'Updated thumbnails and titles',
+      'Edited videos with faster, cleaner cuts'
+    ],
+    tags: ['Content Strategy', 'Video Editing', 'Channel Revamp']
   },
   {
     id: 'prapti-chowdhury',
     title: 'Prapti Chowdhury',
     client: 'Prapti Chowdhury',
-    category: 'Influencer Advertising Campaigns',
+    category: 'Influencer Ad Campaigns',
     accentColor: '#B794F4',
     externalUrl: 'https://www.instagram.com/prapti_chowdhuryy/',
-    shortDescription:
-      'Collaborated on advertising content and brand promotional campaigns for social media.',
-    tags: ['Influencer Marketing', 'Sponsored Campaigns', 'Short-form Video', 'Brand Partnerships'],
-    caseStudy: {
-      overview:
-        'Collaborated on high-impact advertising content and branded promotional campaigns on Instagram, balancing authentic creator voice with strict sponsor brand guidelines.',
-      objectives: [
-        'Produce seamless promotional Reels and Stories that feel organic to the creator’s feed',
-        'Satisfy brand partnership deliverables while maximizing audience comments and shares',
-        'Apply high-precision color grading, audio mixing, and kinetic typography',
-        'Drive viewer action through subtle, natural call-to-actions'
-      ],
-      role: 'Creative Collaborator & Video Editor',
-      creativeApproach:
-        'Blended editorial lifestyle aesthetic with punchy short-form storytelling techniques, utilizing hook-based opening sequences and kinetic captions to ensure maximum scroll-stopping power.',
-      workShowcaseDescription:
-        'Short-form vertical video edits (9:16), animated brand callouts, aesthetic transition cuts, and promotional story assets.',
-      outcomeAndLearnings:
-        'Delivered brand partner campaigns that met high aesthetic standards while generating authentic organic conversation and positive sponsor feedback.'
-    }
+    thumbnail: '/work/lenskart-poster.jpg',
+    videoFile: '/work/lenskart-reel.mp4',
+    videoOrientation: 'vertical',
+    videoCaption: 'Lenskart Shunya Collection · Festive promo reel',
+    shortDescription: 'Promotional reels for brand campaigns on Instagram.',
+    role: 'Video Editor',
+    whatIDid: [
+      'Edited short vertical (9:16) promo reels',
+      'Added captions, transitions and sound design',
+      "Kept the creator's style while following the brand's brief"
+    ],
+    tags: ['Reels', 'Brand Campaigns', 'Short-form']
   }
 ];
 

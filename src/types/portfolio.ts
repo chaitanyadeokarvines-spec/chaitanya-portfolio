@@ -6,18 +6,16 @@ export interface ProjectCaseStudy {
   accentColor: string;
   externalUrl: string;
   thumbnail?: string;
+  /** YouTube video id (plays in a pop-up) */
   videoId?: string;
+  /** Your own mp4, e.g. /work/my-reel.mp4 (put the file in public/work) */
+  videoFile?: string;
   videoOrientation?: 'vertical' | 'horizontal';
+  videoCaption?: string;
   shortDescription: string;
+  role: string;
+  whatIDid: string[];
   tags: string[];
-  caseStudy: {
-    overview: string;
-    objectives: string[];
-    role: string;
-    creativeApproach: string;
-    workShowcaseDescription: string;
-    outcomeAndLearnings: string;
-  };
 }
 
 export interface ServiceItem {
