@@ -27,6 +27,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
   const number = PROJECTS.findIndex((p) => p.id === project.id) + 1;
   const vertical = project.videoOrientation === 'vertical';
   const hasVideo = Boolean(project.videoId || project.videoFile);
+  const isYouTube = project.externalUrl.includes('youtube');
 
   return (
     <div
@@ -101,10 +102,22 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
           )}
 
           {/* Quick facts */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-mono">
             <div className="bg-white border-2 border-[#111111] rounded-2xl p-4 shadow-[3px_3px_0px_#111111]">
               <span className="text-gray-500 block uppercase">Client</span>
               <span className="font-bold text-sm">{project.client}</span>
+            </div>
+            <div className="bg-white border-2 border-[#111111] rounded-2xl p-4 shadow-[3px_3px_0px_#111111]">
+              <span className="text-gray-500 block uppercase">{isYouTube ? 'YouTube channel' : 'Instagram'}</span>
+              <a
+                href={project.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-sm text-[#FF6418] hover:underline inline-flex items-center gap-1 break-all"
+              >
+                <span>{project.handle}</span>
+                <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+              </a>
             </div>
             <div className="bg-white border-2 border-[#111111] rounded-2xl p-4 shadow-[3px_3px_0px_#111111]">
               <span className="text-gray-500 block uppercase">My role</span>
@@ -140,7 +153,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#111111] text-white hover:bg-[#FF6418] rounded-full font-bold text-xs uppercase tracking-wider sticker-btn transition-colors shrink-0"
             >
-              <span>Visit {project.externalUrl.includes('youtube') ? 'Channel' : 'Profile'}</span>
+              <span>Visit {isYouTube ? 'Channel' : 'Profile'}</span>
               <ExternalLink className="w-4 h-4" />
             </a>
           </div>

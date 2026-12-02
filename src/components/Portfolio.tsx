@@ -153,9 +153,9 @@ export const Portfolio: React.FC = () => {
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
                     className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-gray-600 hover:text-[#111111] hover:underline"
-                    title={`Open ${project.title} external link`}
+                    title={`Open ${project.handle} on ${isYouTube ? 'YouTube' : 'Instagram'}`}
                   >
-                    <span>External Link</span>
+                    <span>{project.handle}</span>
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
